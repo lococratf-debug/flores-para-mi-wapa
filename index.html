@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Te amo, Rubí 💛</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #fff8e6;
+      font-family: 'Arial', sans-serif;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+    }
+
+    /* Contenedor de flores */
+    .flowers {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    /* Flor CSS */
+    .flower {
+      position: relative;
+      width: 60px;
+      height: 60px;
+      animation: floatFlower 4s ease-in-out infinite alternate;
+    }
+    @keyframes floatFlower {
+      0% { transform: translateY(0px) rotate(0deg); }
+      100% { transform: translateY(-15px) rotate(10deg); }
+    }
+    .petal {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: yellow;
+      border-radius: 50%;
+      top: 15px;
+      left: 15px;
+    }
+    .petal:nth-child(1) { transform: rotate(0deg) translateX(20px); }
+    .petal:nth-child(2) { transform: rotate(72deg) translateX(20px); }
+    .petal:nth-child(3) { transform: rotate(144deg) translateX(20px); }
+    .petal:nth-child(4) { transform: rotate(216deg) translateX(20px); }
+    .petal:nth-child(5) { transform: rotate(288deg) translateX(20px); }
+    .center {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: orange;
+      border-radius: 50%;
+      top: 20px;
+      left: 20px;
+    }
+
+    /* Mensaje central */
+    .message {
+      font-size: 3em;
+      color: #ff4d6d;
+      text-align: center;
+      margin-top: 60px;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      animation: heartbeat 1s infinite;
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      25% { transform: scale(1.1); }
+      50% { transform: scale(1.2); }
+      75% { transform: scale(1.1); }
+    }
+
+    /* Corazones animados */
+    .heart {
+      position: fixed;
+      width: 30px;
+      height: 30px;
+      background: red;
+      clip-path: polygon(
+        50% 0%, 61% 12%, 75% 15%, 82% 27%, 82% 40%, 
+        75% 55%, 50% 80%, 25% 55%, 18% 40%, 18% 27%, 25% 15%, 39% 12%
+      );
+      animation: float 6s linear infinite;
+      opacity: 0.8;
+    }
+    @keyframes float {
+      0% { transform: translateY(100vh) translateX(0) rotate(0deg); opacity: 0.8; }
+      50% { opacity: 1; }
+      100% { transform: translateY(-10vh) translateX(50px) rotate(360deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Flores arriba -->
+  <div class="flowers">
+    <div class="flower">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="center"></div>
+    </div>
+    <div class="flower">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="center"></div>
+    </div>
+    <div class="flower">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="center"></div>
+    </div>
+  </div>
+
+  <!-- Mensaje central -->
+  <div class="message">Te amo, Rubí 💛</div>
+
+  <!-- Corazones animados -->
+  <div class="heart" style="left: 10%; animation-duration: 5s; width:25px; height:25px;"></div>
+  <div class="heart" style="left: 25%; animation-duration: 6s; width:35px; height:35px;"></div>
+  <div class="heart" style="left: 45%; animation-duration: 7s; width:30px; height:30px;"></div>
+  <div class="heart" style="left: 65%; animation-duration: 5.5s; width:40px; height:40px;"></div>
+  <div class="heart" style="left: 85%; animation-duration: 6.5s; width:25px; height:25px;"></div>
+
+  <!-- Audio -->
+  <audio autoplay loop>
+    <source src="https://drive.google.com/uc?export=download&id=1SJPqkUxNSWEXOFjSatTY2BJ0Y0PLCNhV" type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
